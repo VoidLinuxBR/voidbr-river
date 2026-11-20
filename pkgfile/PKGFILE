@@ -34,6 +34,22 @@ depends=(
 	python3-gobject        # voidbr-river-tweaks (GTK4 + PyGObject)
 	gtk4
 	#
+	grim                   # Captura de tela (Print)
+	slurp                  # Escolher a área da captura
+	swappy                 # Anotar a captura (Super+Print)
+	libnotify              # notify-send (aviso da captura salva)
+	cliphist               # Histórico da área de transferência (Super+V)
+	wdisplays              # Configurar monitores (voidbr-river-displays)
+	kanshi                 # Perfis de monitores salvos
+	wlr-randr              # Ler/ajustar monitores (escala automática 2K/4K)
+	ddcutil                # Brilho de monitor externo (DDC/CI)
+	#
+	loupe                  # Imagens (mimeapps.list)
+	celluloid              # Vídeos
+	amberol                # Músicas
+	zathura                # PDF
+	zathura-pdf-mupdf
+	#
 	nwg-bar             # GTK3-based button bar for wlroots-based compositors
 	nwg-launchers       # GTK-based launchers for window managers
 	nwg-look            # GTK settings editor adapted to work in the wlroots environment
