@@ -23,6 +23,17 @@ depends=(
 	fuzzel
 	Thunar
 	#
+	wlogout                # Menu de energia em tela cheia
+	SwayNotificationCenter # Notificações com painel lateral e não perturbe
+	swaybg                 # Papel de parede
+	gtklock                # Bloqueio de tela
+	swayidle               # Inatividade: bloqueia e apaga a tela
+	wlopm                  # Liga/desliga o monitor (usado pelo swayidle)
+	wob                    # Barra de volume/brilho na tela
+	wlsunset               # Luz noturna
+	python3-gobject        # voidbr-river-tweaks (GTK4 + PyGObject)
+	gtk4
+	#
 	nwg-bar             # GTK3-based button bar for wlroots-based compositors
 	nwg-launchers       # GTK-based launchers for window managers
 	nwg-look            # GTK settings editor adapted to work in the wlroots environment
