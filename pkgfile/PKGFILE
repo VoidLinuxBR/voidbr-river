@@ -19,8 +19,9 @@ depends=(
 	voidbr-gui-common
 	#
 	river
-	yambar
+	Waybar
 	fuzzel
+	Thunar
 	#
 	nwg-bar             # GTK3-based button bar for wlroots-based compositors
 	nwg-launchers       # GTK-based launchers for window managers
